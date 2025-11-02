@@ -1,0 +1,57 @@
+{
+  "name": "@imjxsx/i18n",
+  "version": "3.0.0",
+  "description": "A simple and lightweight JSON-based i18n library for Node.js applications",
+  "type": "module",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "files": [
+    "build",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "tsx source/test.ts",
+    "build": "tsc",
+    "prepare": "pnpm run build"
+  },
+  "keywords": [
+    "i18n",
+    "internationalization",
+    "localization",
+    "translation",
+    "multilingual",
+    "json",
+    "language",
+    "typescript",
+    "nodejs",
+    "node",
+    "javascript",
+    "library",
+    "lightweight",
+    "simple",
+    "framework",
+    "locales",
+    "translations"
+  ],
+  "author": "imjxsx",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imjxsx/i18n.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imjxsx/i18n/issues"
+  },
+  "homepage": "https://github.com/imjxsx/i18n#readme",
+  "packageManager": "pnpm@10.20.0",
+  "devDependencies": {
+    "@types/node": "20.19.5",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@imjxsx/logger": "1.1.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
